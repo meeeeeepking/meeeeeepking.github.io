@@ -183,7 +183,8 @@ nav a:active{
     max-width: 600px;
 }
 #about-me p{
-    margin: 0px auto;
+    margin: 0.5rem auto;
+    text-indent: 2rem;
 }
 #about-me h2{
     text-align: center;

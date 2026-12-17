@@ -23,6 +23,14 @@
         "contentLink" : "/media/unnamed-space-bullet-hell.png",
         "siteLink" : "/game-projects/unnamedspacebullethell"
     },
+    "Teto's Break-In MAX%" : {
+        "description" : "Teto's Break In is a rhythm game made for the RGDC Fall 2026 Game Jam where the vocaloid Kasane Teto preforms a scientology speedrun",
+        "teamSize" : 5,
+        "role" : "Lead Programer",
+        "contentType" : "picture",
+        "contentLink" : "/media/tetobreakin.png",
+        "siteLink" : "/game-projects/tetobreakin"
+    },
     "Possesion" : {
         "description" : "Possesion is a game I made for the Pixle Jam 2025, it is a top down dungeon crawler where you posses the corpses of your enemies instead of healing.",
         "teamSize" : 1,
@@ -48,12 +56,12 @@
         "siteLink" : "/game-projects/melody"
     },
     "Simple Tower Defence" : {
-        "description" : "This was the first game I made and was for a class in highscool. It is a tower defence game inspired by kingdom rush.",
+        "description" : "This was the first game I made and was for a class in highschool. It is a tower defense game inspired by kingdom rush.",
         "teamSize" : 1,
         "role" : "Sole Developer",
         "contentType" : "picture",
-        "contentLink" : "/media/simple-tower-defence.png",
-        "siteLink" :"/game-projects/simpletowerdefence"
+        "contentLink" : "/media/simple-tower-defense.png",
+        "siteLink" :"/game-projects/simpletowerdefense"
     }
 }
 
